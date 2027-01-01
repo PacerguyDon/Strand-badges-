@@ -101,7 +101,7 @@
       "type": "filter",
       "id": "q-remux",
       "name": "Remux",
-      "pattern": "(?i)\\bremux\\b",
+      "pattern": "(?i)\\remux\\b",
       "tagColor": "#00000000",
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
